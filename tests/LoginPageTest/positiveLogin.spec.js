@@ -110,6 +110,7 @@ test.describe("Login - Positive @regression", () => {
     });
 
     await step("Verify Products title is shown", async () => {
+      await inventoryPage.pageTitle.waitFor({ state: "visible" });
       await expect(inventoryPage.pageTitle).toHaveText("Products");
     });
   });
